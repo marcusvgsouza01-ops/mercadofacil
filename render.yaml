@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: mercadofacil-backend
+    env: node
+    rootDir: execution
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+
+  - type: web
+    name: mercadofacil-frontend
+    env: static
+    rootDir: frontend
+    buildCommand: ""
+    publishDir: "."
